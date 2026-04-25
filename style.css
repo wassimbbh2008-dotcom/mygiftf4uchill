@@ -1,0 +1,39 @@
+body {
+  text-align: center;
+  background: #111;
+  color: white;
+  font-family: Arial;
+  overflow: hidden;
+}
+
+input {
+  padding: 10px;
+  width: 200px;
+}
+
+button {
+  padding: 10px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.balloon {
+  position: absolute;
+  bottom: -50px;
+  width: 30px;
+  height: 40px;
+  background: red;
+  border-radius: 50%;
+  animation: floatUp 4s linear forwards;
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-800px);
+    opacity: 0;
+  }
+}
